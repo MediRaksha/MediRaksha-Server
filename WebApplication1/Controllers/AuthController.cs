@@ -14,7 +14,6 @@ namespace WebApplication1.Controllers
         {
             _repository = repository;
         }
-
         [HttpPost("login")]
         public IActionResult Login([FromBody]LoginRequest request)
         {
